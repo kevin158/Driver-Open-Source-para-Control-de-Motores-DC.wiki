@@ -6,13 +6,13 @@ La interfaz gráfica fue implementada con NodeJS utilizando el framework ReactJS
 
 ## Instalar dependencias:
 
-Dentro de la carpeta UI:
+Dentro de la carpeta **UI**:
 
 $ sudo npm install
 
 ## Ejecutar el servidor de desarrollo:
 
-Dentro de la carpeta UI:
+Dentro de la carpeta **UI**:
 
 $ npm start
 
