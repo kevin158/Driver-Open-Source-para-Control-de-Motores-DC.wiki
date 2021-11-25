@@ -18,4 +18,4 @@ $ ./server
 
 Esto ejecutará el servidor. En consola se debe ver lo siguiente:
 
-
+![](https://github.com/kevin158/Driver-Open-Source-para-Control-de-Motores-DC/blob/main/wiki_images/Server.png)
