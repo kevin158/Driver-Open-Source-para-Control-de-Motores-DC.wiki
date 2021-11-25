@@ -6,6 +6,8 @@ El control del hardware se da por medio de un Arduino Uno. El hardware consiste 
 
 Esquemático del circuito:
 
+![](https://github.com/kevin158/Driver-Open-Source-para-Control-de-Motores-DC/blob/main/wiki_images/Circuit.png)
+
 A continuación, la descripción de a dónde se conectan en el circuito los pines utilizados del Arduino.
 
 * Pin 0: TX del CH341
