@@ -18,3 +18,4 @@ $ lsmod | grep usb
 
 Si el driver está correctamente instanciado, se deberán ver listado los siguientes módulos:
 
+![](https://github.com/kevin158/Driver-Open-Source-para-Control-de-Motores-DC/blob/main/wiki_images/Driver_Check.png)
