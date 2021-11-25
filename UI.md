@@ -18,6 +18,8 @@ $ npm start
 
 # Visualización de la interfaz gráfica
 
+![](https://github.com/kevin158/Driver-Open-Source-para-Control-de-Motores-DC/blob/main/wiki_images/UI.png)
+
 * Info: Muestra información sobre el proyecto.
 * Ayuda: Muestra información sobre las funcionalidades de los otros botones.
 * Verificación: Se utiliza para verificar la conexión del programa con el dispositivo externo.
